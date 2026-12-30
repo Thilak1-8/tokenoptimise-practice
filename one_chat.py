@@ -7,3 +7,13 @@ print(chat["tokens"])
 # not by their position in the dictionary.
 chat = {"status": "open", "topic": "Refund", "tokens": 2000}
 print(chat["tokens"])
+
+
+chats = [
+    {"topic": "Refund", "tokens": 2000},
+    {"topic": "Invoice", "tokens": 1500},
+]
+
+#print(chats["topic"]) #the Error is TypeError Means Indices are number only not string or anything one numbers 
+print(chats[1]["topic"]) # correct Print Statement
+#print(chats[3]["topic"]) # it shows indexError means that No available topics only less than 3 topics available in chat list
