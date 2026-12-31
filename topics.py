@@ -1,8 +1,9 @@
-"""topics = ["Refund", "Invoice", "Login"]
+topics = ["Refund", "Invoice", "Login"]
 
 print(topics)
 
 topics.append("Delay")
+
 print(topics)
 
 topics[3]="Address"
@@ -13,7 +14,7 @@ print(topics)
 del topics[1]
 
 print(topics) 
-
+"""
 chats = [
     {"topic": "Refund", "tokens": 2000},
     {"topic": "Invoice", "tokens": 1500},
@@ -28,11 +29,11 @@ print(chats)
 print(chats[2][0]) 
 
 #The error appeared on the later print() line because the invalid list/dictionary 
-#access was executed there, not on the earlier append or print lines.  """
+#access was executed there, not on the earlier append or print lines.  
 
 chat = {"topic": "Refund", "status": "open"}
 
 del chat["status"]
 del chat["status"]
 
-print(chat)
+print(chat)"""
