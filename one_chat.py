@@ -17,3 +17,18 @@ chats = [
 #print(chats["topic"]) #the Error is TypeError Means Indices are number only not string or anything one numbers 
 print(chats[1]["topic"]) # correct Print Statement
 #print(chats[3]["topic"]) # it shows indexError means that No available topics only less than 3 topics available in chat list
+chat = {
+    "topic": "Refund",
+    "tokens": 2000,
+    "agent": "Ramya",
+}
+
+print(chat)
+
+chat["status"]="open" #Create
+chat["tokens"]=2500     #update
+del chat["agent"]      #Delete
+
+chat["Topic"]="Invoice" #Every thing Works fine Here ,We are Create Another Key value into
+#into chat Dict.it Assumes topic and Topic are different Keys
+print(chat)  #Read
