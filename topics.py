@@ -1,4 +1,4 @@
-topics = ["Refund", "Invoice", "Login"]
+"""topics = ["Refund", "Invoice", "Login"]
 
 print(topics)
 
@@ -12,4 +12,19 @@ print(topics)
 
 del topics[1]
 
-print(topics)
+print(topics) """
+chats = [
+    {"topic": "Refund", "tokens": 2000},
+    {"topic": "Invoice", "tokens": 1500},
+]
+
+chats.append({"topic": "Login"})
+print(chats)
+
+#print(chats[2]["topic"])   #The Difference About the Third Item is that here in third we have list of dict
+#To Access this we pass Integers not strings---->TypeError
+
+print(chats[2][0]) 
+
+#The error appeared on the later print() line because the invalid list/dictionary 
+#access was executed there, not on the earlier append or print lines.
